@@ -7,6 +7,8 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.google.android.material.appbar.MaterialToolbar
+import com.google.android.material.bottomnavigation.BottomNavigationView
 
 class HomeActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -14,22 +16,36 @@ class HomeActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(R.layout.activity_home)
 
-//        findViewById<LinearLayout>(R.id.btnHome).setOnClickListener {
-//            startActivity(Intent(this, HomeActivity::class.java))
-//        }
+        // Barra AppBar para el encabezado
+        val toolbar = findViewById<MaterialToolbar>(R.id.toolbar_header)
+        toolbar.title = "Menú Principal"
+        setSupportActionBar(toolbar)
 
-        findViewById<LinearLayout>(R.id.btnRegistrar).setOnClickListener {
-            startActivity(Intent(this, Registro::class.java))
+        // Flecha a la izquierda → vuelve atrás
+        toolbar.setNavigationOnClickListener {
+            onBackPressedDispatcher.onBackPressed()
         }
+        //Barra de Navegacion inferior
+        val bottomNav = findViewById<BottomNavigationView>(R.id.bottom_navigation)
+        // Resaltar el ítem actual
+        bottomNav.selectedItemId = R.id.nav_home
 
-        findViewById<LinearLayout>(R.id.btnActividades).setOnClickListener {
-            startActivity(Intent(this, Actividades::class.java))
+        bottomNav.setOnItemSelectedListener { item ->
+            when (item.itemId) {
+                R.id.nav_registrar -> {
+                    startActivity(Intent(this, Registro::class.java))
+                    true
+                }
+                R.id.nav_actividades-> {
+                    startActivity(Intent(this, Actividades::class.java))
+                    true
+                }
+                R.id.nav_cobrar -> {
+                    startActivity(Intent(this, Cobrar::class.java))
+                    true
+                }
+                else -> false
+            }
         }
-
-        findViewById<LinearLayout>(R.id.btnCobrar).setOnClickListener {
-            startActivity(Intent(this, Cobrar::class.java))
-        }
-
-
     }
 }
