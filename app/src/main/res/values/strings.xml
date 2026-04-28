@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">UI_ClubDeportivo</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_socios">Registrar</string>
+    <string name="nav_actividades">Actividades</string>
+    <string name="nav_cobros">Cobros</string>
 </resources>
