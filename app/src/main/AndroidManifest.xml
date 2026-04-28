@@ -12,6 +12,18 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.UI_ClubDeportivo">
         <activity
+            android:name=".CobroCuotaOkActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CobroActividadOkActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CobrarCuotaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CobrarActividadActivity"
+            android:exported="false" />
+        <activity
             android:name=".Cobrar"
             android:exported="false" />
         <activity

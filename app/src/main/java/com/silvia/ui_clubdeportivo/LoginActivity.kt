@@ -12,6 +12,7 @@ class LoginActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_login)
+
         val btnIrMenu=findViewById<Button>(R.id.btnLogin)
         btnIrMenu.setOnClickListener {
             val intent= Intent(this, HomeActivity::class.java)

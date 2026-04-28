@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_registrar"
+        android:icon="@drawable/ic_miembros"
+        android:title="Registrar" />
+
+    <item
+        android:id="@+id/nav_actividades"
+        android:icon="@drawable/ic_actividades"
+        android:title="Actividades" />
+
+
+    <item
+        android:id="@+id/nav_cobrar"
+        android:icon="@drawable/cobrar"
+        android:title="Cobrar" />
+
+</menu>

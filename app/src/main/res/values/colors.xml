@@ -23,4 +23,8 @@
     <color name="text_primary">#212121</color>
     <color name="text_secondary">#757575</color>
     <color name="text_on_primary">#FFFFFF</color>
+    <color name="red">#F00</color>
+    <color name="primario">#3F51B5</color>
+    <color name="secundario">#DC9D28</color>
+    <color name="fondo">#EEEEEE</color>
 </resources>
