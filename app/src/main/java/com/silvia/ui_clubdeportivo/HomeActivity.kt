@@ -2,27 +2,51 @@ package com.silvia.ui_clubdeportivo
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
-import android.widget.PopupMenu
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
+import com.google.android.material.bottomnavigation.BottomNavigationView
 
-class HomeActivity : BaseActivity() {
+class HomeActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_home)
 
+        setupBottomNav()
         setupCardListeners()
-        setupBottomNavigation(NavItem.HOME)
         cargarCuotasPendientes()
     }
 
-    override fun onResume() {
-        super.onResume()
-        cargarCuotasPendientes()
+    private fun setupBottomNav() {
+        val bottomNav = findViewById<BottomNavigationView>(R.id.bottomNavigation)
+
+        bottomNav.selectedItemId = R.id.nav_home
+
+        bottomNav.setOnItemSelectedListener { item ->
+            when (item.itemId) {
+
+                R.id.nav_registrar -> {
+                    startActivity(Intent(this, Registro::class.java))
+                    true
+                }
+
+                R.id.nav_actividades -> {
+                    startActivity(Intent(this, Actividades::class.java))
+                    true
+                }
+
+                R.id.nav_home -> true
+
+                R.id.nav_cobrar -> {
+                    startActivity(Intent(this, Cobrar::class.java))
+                    true
+                }
+
+                else -> false
+            }
+        }
     }
 
     private fun cargarCuotasPendientes() {
@@ -36,18 +60,14 @@ class HomeActivity : BaseActivity() {
             view.findViewById<TextView>(R.id.tvNombre).text = socio.nombre
             view.findViewById<TextView>(R.id.tvDni).text = "DNI: ${socio.dni}"
             view.findViewById<TextView>(R.id.tvMonto).text = "Pendiente: $${socio.monto}"
-            view.findViewById<android.widget.Button>(R.id.btnBloquear).setOnClickListener { }
 
             container.addView(view)
         }
-
-        val tvNoCuotas = findViewById<View>(R.id.tvNoCuotas)
-        tvNoCuotas.visibility = if (sociosConCuotaPendiente.isEmpty()) View.VISIBLE else View.GONE
     }
 
-    private fun setupCardListeners() { 
-        findViewById<View>(R.id.cardRegistro)?.setOnClickListener {
+    private fun setupCardListeners() {
+        findViewById<android.view.View>(R.id.cardRegistro)?.setOnClickListener {
             startActivity(Intent(this, UsersActivity::class.java))
         }
-    }    
+    }
 }

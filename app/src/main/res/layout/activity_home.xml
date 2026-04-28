@@ -171,7 +171,10 @@
 
     </ScrollView>
 
-    <!-- BOTTOM NAVIGATION -->
-    <include layout="@layout/bottom_navigation"/>
-
+    <!-- Incluimos el componente de navegación inferior -->
+    <include
+        android:id="@+id/bottomNavigation"
+        layout="@layout/component_botton_nav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
 </LinearLayout>
