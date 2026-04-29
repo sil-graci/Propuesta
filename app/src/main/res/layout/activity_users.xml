@@ -18,7 +18,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
-            android:text="Socios/No socios"
+            android:text="@string/socios_title"
             android:textSize="20sp"
             android:textStyle="bold"
             android:textColor="@color/white"/>
@@ -40,17 +40,18 @@
         <com.google.android.material.tabs.TabItem
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Socios"/>
+            android:text="@string/socios_tab_socios"/>
 
         <com.google.android.material.tabs.TabItem
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="No Socios"/>
+
+            android:text="@string/socios_tab_no_socios"/>
 
         <com.google.android.material.tabs.TabItem
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Bloqueados"/>
+            android:text="@string/socios_tab_bloqueados"/>
 
     </com.google.android.material.tabs.TabLayout>
 
@@ -69,7 +70,7 @@
             android:layout_width="0dp"
             android:layout_height="36dp"
             android:layout_weight="1"
-            android:text="Todos"
+            android:text="@string/socios_subtab_todos"
             android:textSize="11sp"
             android:textAllCaps="false"
             android:textColor="@color/primary"/>
@@ -80,7 +81,7 @@
             android:layout_height="36dp"
             android:layout_weight="1"
             android:layout_marginStart="4dp"
-            android:text="Al día"
+            android:text="@string/socios_subtab_al_dia"
             android:textSize="11sp"
             android:textAllCaps="false"
             android:textColor="@color/primary"/>
@@ -91,7 +92,7 @@
             android:layout_height="36dp"
             android:layout_weight="1"
             android:layout_marginStart="4dp"
-            android:text="Pendientes"
+            android:text="@string/socios_subtab_pendientes"
             android:textSize="11sp"
             android:textAllCaps="false"
             android:textColor="@color/primary"/>
@@ -113,7 +114,7 @@
             android:id="@+id/etBuscar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Buscar por nombre o DNI..."
+            android:hint="@string/socios_buscar_hint"
             android:textColorHint="@color/text_secondary"
             android:textColor="@color/text_primary"
             android:padding="10dp"
@@ -156,7 +157,7 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:gravity="center"
-            android:text="No hay usuarios para mostrar"
+            android:text="@string/socios_empty"
             android:textColor="@color/text_secondary"
             android:visibility="gone"/>
 

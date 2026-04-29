@@ -5,6 +5,11 @@
     <string name="nav_actividades">Actividades</string>
     <string name="nav_cobros">Cobros</string>
 
+    <!-- SPLASH / WELCOME -->
+    <string name="splash_logo_desc">Logo de la aplicación</string>
+    <string name="splash_saludo">Bienvenido a Vitalia</string>
+    <string name="splash_loading">Ingresando...</string>
+
     <!-- LOGIN -->
     <string name="logo_club">Logo del club deportivo</string>
     <string name="login_title">Ingresar</string>
@@ -37,6 +42,21 @@
     <string name="home_socios_subtitle">Gestión de socios</string>
     <string name="home_cuotas_title">Clientes con cuota pendiente</string>
     <string name="home_no_cuotas">No hay cuotas pendientes</string>
+
+    <!-- SOCIOS / LISTADO -->
+    <string name="socios_title">Socios/No socios</string>
+
+    <string name="socios_tab_socios">Socios</string>
+    <string name="socios_tab_no_socios">No Socios</string>
+    <string name="socios_tab_bloqueados">Bloqueados</string>
+
+    <string name="socios_subtab_todos">Todos</string>
+    <string name="socios_subtab_al_dia">Al día</string>
+    <string name="socios_subtab_pendientes">Pendientes</string>
+
+    <string name="socios_buscar_hint">Buscar por nombre o DNI...</string>
+
+    <string name="socios_empty">No hay usuarios para mostrar</string>
 
 
 
