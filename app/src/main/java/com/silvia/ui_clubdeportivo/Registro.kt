@@ -2,9 +2,13 @@ package com.silvia.ui_clubdeportivo
 
 import android.content.Intent
 import android.os.Bundle
+import android.widget.Button
 import com.google.android.material.bottomnavigation.BottomNavigationView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
+
+import android.widget.Toast
 
 class Registro : AppCompatActivity() {
 
@@ -12,6 +16,11 @@ class Registro : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_registro)
+        val botonRegistrar = findViewById<Button>(R.id.btnRegistrar)
+
+        botonRegistrar.setOnClickListener {
+            Toast.makeText(this, "Registro guardado", Toast.LENGTH_SHORT).show()
+        }
 
         // Barra de navegación inferior
         val bottomNav = findViewById<BottomNavigationView>(R.id.bottom_navigation)
@@ -35,6 +44,22 @@ class Registro : AppCompatActivity() {
 
                 else -> false
             }
+        }
+
+        botonRegistrar.setOnClickListener {
+            MaterialAlertDialogBuilder(this)
+                .setTitle("Confirmar registro")
+                .setMessage("¿Desea registrar este socio/no socio?")
+                .setPositiveButton("Sí") { _, _ ->
+
+                    MaterialAlertDialogBuilder(this)
+                        .setTitle("Éxito")
+                        .setMessage("El registro se guardó correctamente")
+                        .setPositiveButton("OK", null)
+                        .show()
+                }
+                .setNegativeButton("No", null)
+                .show()
         }
     }
 }
