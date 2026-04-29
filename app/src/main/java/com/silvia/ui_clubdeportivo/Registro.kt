@@ -9,6 +9,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
 import android.widget.Toast
+import com.google.android.material.appbar.MaterialToolbar
 
 class Registro : AppCompatActivity() {
 
@@ -20,6 +21,14 @@ class Registro : AppCompatActivity() {
 
         botonRegistrar.setOnClickListener {
             Toast.makeText(this, "Registro guardado", Toast.LENGTH_SHORT).show()
+        }
+
+        val toolbar = findViewById<MaterialToolbar>(R.id.toolbar_header)
+        setSupportActionBar(toolbar)
+        supportActionBar?.title = "Registro de usuario"
+
+        toolbar.setNavigationOnClickListener {
+            onBackPressedDispatcher.onBackPressed()
         }
 
         // Barra de navegación inferior
