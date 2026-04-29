@@ -24,7 +24,7 @@
             android:layout_width="140dp"
             android:layout_height="140dp"
             android:src="@drawable/iconoclub"
-            android:contentDescription="logo" />
+            android:contentDescription="@string/registro_logo_desc" />
 
     </LinearLayout>
 
@@ -56,7 +56,7 @@
                     android:id="@+id/campoNombre"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:hint="Nombre"
+                    android:hint="@string/registro_nombre_hint"
                     android:layout_marginBottom="10dp" />
 
                 <!-- APELLIDO -->
@@ -64,7 +64,7 @@
                     android:id="@+id/campoApellido"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:hint="Apellido"
+                    android:hint="@string/registro_apellido_hint"
                     android:layout_marginBottom="10dp" />
 
                 <!-- DNI -->
@@ -72,7 +72,7 @@
                     android:id="@+id/campoDni"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:hint="DNI"
+                    android:hint="@string/registro_dni_hint"
                     android:inputType="number"
                     android:layout_marginBottom="10dp" />
 
@@ -81,7 +81,7 @@
                     android:id="@+id/campoDireccion"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:hint="Dirección"
+                    android:hint="@string/registro_direccion_hint"
                     android:layout_marginBottom="10dp" />
 
                 <!-- TELÉFONO -->
@@ -89,7 +89,7 @@
                     android:id="@+id/campoTelefono"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:hint="Teléfono"
+                    android:hint="@string/registro_telefono_hint"
                     android:inputType="phone"
                     android:layout_marginBottom="10dp" />
 
@@ -98,7 +98,7 @@
                     android:id="@+id/campoCorreo"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:hint="Correo"
+                    android:hint="@string/registro_correo_hint"
                     android:inputType="textEmailAddress"
                     android:layout_marginBottom="10dp" />
 
@@ -107,7 +107,7 @@
                     android:id="@+id/checkApto"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Entregó apto físico"
+                    android:text="@string/registro_check_apto"
                     android:layout_marginBottom="10dp" />
 
                 <!-- RADIO GROUP -->
@@ -122,13 +122,13 @@
                         android:id="@+id/radioSocio"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Socio" />
+                        android:text="@string/registro_radio_socio" />
 
                     <RadioButton
                         android:id="@+id/radioNoSocio"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="No socio"
+                        android:text="@string/registro_radio_no_socio"
                         android:layout_marginStart="20dp" />
                 </RadioGroup>
 
@@ -136,7 +136,7 @@
                     android:id="@+id/btnRegistrar"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Registrar" />
+                    android:text="@string/registro_button" />
 
             </LinearLayout>
 

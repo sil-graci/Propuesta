@@ -4,4 +4,40 @@
     <string name="nav_socios">Registrar</string>
     <string name="nav_actividades">Actividades</string>
     <string name="nav_cobros">Cobros</string>
+
+    <!-- LOGIN -->
+    <string name="logo_club">Logo del club deportivo</string>
+    <string name="login_title">Ingresar</string>
+    <string name="login_usuario_hint">Usuario</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_button">Ingresar</string>
+
+    <!-- REGISTRO -->
+    <string name="registro_nombre_hint">Nombre</string>
+    <string name="registro_apellido_hint">Apellido</string>
+    <string name="registro_dni_hint">DNI</string>
+    <string name="registro_direccion_hint">Dirección</string>
+    <string name="registro_telefono_hint">Teléfono</string>
+    <string name="registro_correo_hint">Correo</string>
+
+    <string name="registro_check_apto">Entregó apto físico</string>
+
+    <string name="registro_radio_socio">Socio</string>
+    <string name="registro_radio_no_socio">No socio</string>
+
+    <string name="registro_button">Registrar</string>
+
+    <string name="registro_logo_desc">Logo del registro de socios</string>
+
+    <!-- HOME -->
+    <string name="home_menu_title">Menú Principal</string>
+    <string name="home_welcome">Bienvenido</string>
+    <string name="home_subtitle">Gestiona tu club desde aquí</string>
+    <string name="home_socios_title">Socio/No Socio</string>
+    <string name="home_socios_subtitle">Gestión de socios</string>
+    <string name="home_cuotas_title">Clientes con cuota pendiente</string>
+    <string name="home_no_cuotas">No hay cuotas pendientes</string>
+
+
+
 </resources>

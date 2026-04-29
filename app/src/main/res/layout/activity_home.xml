@@ -58,7 +58,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Bienvenido"
+                        android:text="@string/home_welcome"
                         android:textSize="28sp"
                         android:textStyle="bold"
                         android:textColor="@color/white"/>
@@ -66,7 +66,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Gestiona tu club desde aquí"
+                        android:text="@string/home_subtitle"
                         android:textSize="14sp"
                         android:textColor="@color/white"
                         android:layout_marginTop="4dp"/>
@@ -114,7 +114,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Socio/No Socio"
+                            android:text="@string/home_socios_title"
                             android:textSize="14sp"
                             android:textStyle="bold"
                             android:textColor="@color/text_primary"
@@ -123,7 +123,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Gestión de socios"
+                            android:text="@string/home_socios_subtitle"
                             android:textSize="12sp"
                             android:textColor="@color/text_secondary"/>
 
@@ -137,7 +137,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Clientes con cuota pendiente"
+                android:text="@string/home_cuotas_title"
                 android:textSize="16sp"
                 android:textStyle="bold"
                 android:textColor="@color/text_primary"
@@ -160,7 +160,7 @@
                 android:id="@+id/tvNoCuotas"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="No hay cuotas pendientes"
+                android:text="@string/home_no_cuotas"
                 android:textSize="14sp"
                 android:textColor="@color/text_secondary"
                 android:gravity="center"
