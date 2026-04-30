@@ -6,9 +6,10 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_gravity="bottom"
-    android:background="@color/primario"
+    android:background="@color/primary"
     app:itemIconTint="@color/white"
     app:itemTextColor="@color/white"
+    app:itemIconSize="32dp"
     app:itemActiveIndicatorStyle="@style/App.Custom.Indicator"
     app:menu="@menu/bottom_nav_menu"
     app:labelVisibilityMode="labeled" />

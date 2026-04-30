@@ -35,3 +35,12 @@ data class Cobro(
     val fecha: String,
     val estado: String
 )
+
+data class carnet (
+    val idcarnet: Int,
+    val nrocarnet: String,
+    val fechaEmision: String,
+    val fechaVencimiento: String,
+    val estado: String,
+    val socioId: Int
+)

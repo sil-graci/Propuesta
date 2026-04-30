@@ -82,3 +82,11 @@ val sociosAlDia = listOf(
     Socio(7, "Roberto Gómez", "roberto@test.com", "666777888", "11223344G", "2026-04-27", "activo", tipo = "socio", fechaVencimiento = "2026-09-25"),
     Socio(9, "Miguel Ruiz", "miguel@test.com", "888999000", "44332211I", "2026-04-27", "activo", tipo = "socio", fechaVencimiento = "2026-11-05")
 )
+
+
+val carnetEmitidos = listOf(
+    carnet(1, "C-3", "2026-04-29", "2027-04-29", "Activo", 3),
+    carnet(2, "C-6", "2026-04-29", "2027-04-29", "Activo", 6),
+    carnet(3, "C-7", "2026-04-29", "2027-04-29", "Activo", 7),
+    carnet(4, "C-9", "2026-04-29", "2027-04-29", "Activo", 9)
+)
