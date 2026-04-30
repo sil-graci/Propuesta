@@ -9,12 +9,18 @@
 
     <style name="Theme.UI_ClubDeportivo" parent="Base.Theme.UI_ClubDeportivo" />
 
+
+    <!-- Estilo del texto del título -->
     <style name="MyToolbarTitle" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
         <item name="android:textStyle">bold</item>
-        <item name="android:textSize">24sp</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">@color/white</item>
     </style>
 
+    <!-- Estilo general del Toolbar -->
     <style name="App.Custom.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
-        <item name="android:color">@color/black</item>        <!-- color del highlight -->
+        <item name="android:color">@color/primary_light</item>
+
     </style>
+
 </resources>

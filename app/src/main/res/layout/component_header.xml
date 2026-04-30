@@ -6,9 +6,11 @@
     android:id="@+id/toolbar_header"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:background="@color/primario"
+    android:background="@color/primary"
+    android:paddingTop="40dp"
+    android:paddingBottom="16dp"
+    android:paddingHorizontal="16dp"
     app:title="Titulo"
     app:titleCentered="true"
-    app:titleTextColor="@color/white"
     app:titleTextAppearance="@style/MyToolbarTitle"
-    app:navigationIcon="@drawable/ic_volver" />
+    app:navigationIcon="@drawable/ic_volver"/>
