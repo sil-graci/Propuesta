@@ -13,12 +13,6 @@
         android:gravity="center"
         android:background="@drawable/fondo2">
 
-        <ImageView
-            android:layout_width="140dp"
-            android:layout_height="140dp"
-            android:src="@drawable/iconoclub"
-            android:contentDescription="@string/logo_club"/>
-
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -27,6 +21,14 @@
             android:textSize="20sp"
             android:textStyle="bold"
             android:layout_marginTop="8dp"/>
+
+        <ImageView
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:src="@drawable/iconoclub"
+            android:contentDescription="@string/logo_club"/>
+
+
     </LinearLayout>
 
     <!--  PARTE INFERIOR (FORMULARIO) -->

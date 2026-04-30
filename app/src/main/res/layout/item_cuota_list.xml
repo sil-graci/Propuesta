@@ -71,7 +71,7 @@
             android:id="@+id/btnBloquear"
             android:layout_width="wrap_content"
             android:layout_height="32dp"
-            android:text="Bloquear"
+            android:text="@string/item_bloquear"
             android:textSize="10sp"
             android:textAllCaps="false"
             android:textColor="@color/white"
