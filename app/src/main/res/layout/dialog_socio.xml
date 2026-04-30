@@ -9,7 +9,7 @@
         android:id="@+id/etNombre"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Nombre *"
+        android:hint="@string/form_nombre_hint"
         android:textColor="@color/text_primary"
         android:textColorHint="@color/text_secondary"
         android:inputType="textPersonName"
@@ -19,7 +19,7 @@
         android:id="@+id/etEmail"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Email"
+        android:hint="@string/form_email_hint"
         android:textColor="@color/text_primary"
         android:textColorHint="@color/text_secondary"
         android:inputType="textEmailAddress"
@@ -29,7 +29,7 @@
         android:id="@+id/etTelefono"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Teléfono"
+        android:hint="@string/form_telefono_hint"
         android:textColor="@color/text_primary"
         android:textColorHint="@color/text_secondary"
         android:inputType="phone"
@@ -39,7 +39,7 @@
         android:id="@+id/etDni"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="DNI *"
+        android:hint="@string/form_dni_hint"
         android:textColor="@color/text_primary"
         android:textColorHint="@color/text_secondary"
         android:inputType="text"
@@ -55,13 +55,13 @@
             android:id="@+id/rbSocio"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Socio"/>
+            android:text="@string/form_tipo_socio"/>
 
         <RadioButton
             android:id="@+id/rbNoSocio"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="No Socio"
+            android:text="@string/form_tipo_no_socio"
             android:checked="true"
             android:buttonTint="@color/primary"
             android:layout_marginStart="16dp"/>

@@ -58,6 +58,16 @@
 
     <string name="socios_empty">No hay usuarios para mostrar</string>
 
+    <!-- FORM USUARIO (REUTILIZABLE) -->
+    <string name="form_nombre_hint">Nombre *</string>
+    <string name="form_email_hint">Email</string>
+    <string name="form_telefono_hint">Teléfono</string>
+    <string name="form_dni_hint">DNI *</string>
 
+    <string name="form_tipo_socio">Socio</string>
+    <string name="form_tipo_no_socio">No Socio</string>
+
+    <!-- ITEM USUARIO -->
+    <string name="item_bloquear">Bloquear</string>
 
 </resources>
