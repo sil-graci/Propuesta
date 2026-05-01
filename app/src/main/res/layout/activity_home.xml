@@ -7,7 +7,6 @@
     android:orientation="vertical"
     android:background="#FFFFFF">
 
-
     <!-- BARRA SUPERIOR -->
     <LinearLayout
         android:layout_width="match_parent"
@@ -17,7 +16,6 @@
         android:padding="8dp"
         android:background="#FFFFFF">
 
-        <!-- BOTÓN BACK -->
         <ImageView
             android:id="@+id/btnBack"
             android:layout_width="30dp"
@@ -25,7 +23,6 @@
             android:src="@android:drawable/ic_media_previous"
             android:layout_marginEnd="10dp" />
 
-        <!-- LOGO -->
         <ImageView
             android:layout_width="50dp"
             android:layout_height="50dp"
@@ -34,7 +31,6 @@
             android:scaleType="centerCrop"
             android:src="@drawable/img" />
 
-        <!-- TÍTULO -->
         <TextView
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -44,18 +40,14 @@
             android:textColor="#222222"
             android:gravity="center" />
 
-        <!-- MENÚ -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="⋮"
             android:textSize="28sp"
             android:textColor="#222222" />
-
     </LinearLayout>
 
-
-    <!-- LÍNEA TURQUESA -->
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
@@ -74,7 +66,7 @@
             android:padding="16dp">
 
             <!-- Welcome Card -->
-            <androidx.cardview.widget.CardView xmlns:app="http://schemas.android.com/apk/res-auto"
+            <androidx.cardview.widget.CardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="16dp"
@@ -103,9 +95,7 @@
                         android:text="Gestiona tu club desde aquí"
                         android:textColor="#5C6BC0"
                         android:textSize="14sp" />
-
                 </LinearLayout>
-
             </androidx.cardview.widget.CardView>
 
             <!-- Grid Menu -->
@@ -114,10 +104,10 @@
                 android:layout_height="wrap_content"
                 android:columnCount="2"
                 android:rowCount="2"
-                android:useDefaultMargins="true">
+                android:useDefaultMargins="true"
+                android:layout_marginBottom="14dp">
 
-                <!-- Users -->
-                <androidx.cardview.widget.CardView xmlns:app="http://schemas.android.com/apk/res-auto"
+                <androidx.cardview.widget.CardView
                     android:id="@+id/cardRegistro"
                     android:layout_width="0dp"
                     android:layout_height="120dp"
@@ -158,28 +148,68 @@
                             android:text="@string/home_socios_subtitle"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp" />
-
                     </LinearLayout>
-
                 </androidx.cardview.widget.CardView>
-
             </GridLayout>
-            <!-- CONTENIDO CON SCROLL -->
-            <ScrollView
+
+            <!-- TITULOS -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Clientes con Cuotas Pendientes"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:textColor="#222222" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bloqueo de carnet"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#222222"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:padding="10dp">
+                android:layout_height="wrap_content"
+                android:text="Tildar para Bloquear"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:gravity="end"
+                android:layout_marginBottom="8dp" />
+
+            <!-- TARJETA 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="105dp"
+                android:orientation="horizontal"
+                android:background="@drawable/edit_text_bg"
+                android:padding="8dp"
+                android:layout_marginBottom="8dp">
+
+                <ImageView
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:src="@drawable/imagen1"
+                    android:scaleType="centerCrop"
+                    android:layout_marginEnd="10dp"
+                    android:contentDescription="imagen"
+                    android:background="@drawable/circle_image"
+                    android:padding="3dp" />
 
                 <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical">
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center_vertical">
 
-                    <!-- TITULOS -->
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Clientes con Cuotas Pendientes"
+                        android:text="Martín López"
                         android:textStyle="bold"
                         android:textSize="15sp"
                         android:textColor="#222222" />
@@ -187,124 +217,73 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Bloqueo de carnet"
-                        android:textStyle="bold"
-                        android:textSize="14sp"
-                        android:textColor="#222222"
-                        android:layout_marginBottom="4dp" />
-
-                    <TextView
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:text="Tildar para Bloquear"
-                        android:textSize="11sp"
-                        android:textStyle="bold"
-                        android:textColor="#222222"
-                        android:gravity="end"
-                        android:layout_marginBottom="8dp" />
-
-                    <!-- ===== TARJETA (COPIAR 6 VECES CAMBIANDO DATOS) ===== -->
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="105dp"
-                        android:orientation="horizontal"
-                        android:background="#F5F5F5"
-                        android:padding="8dp"
-                        android:layout_marginBottom="8dp">
-
-                        <ImageView
-                            android:layout_width="78dp"
-                            android:layout_height="78dp"
-                            android:src="@drawable/imagen1"
-                            android:scaleType="centerCrop"
-                            android:layout_marginEnd="10dp"
-                            android:contentDescription="imagen"
-                            android:background="@android:color/darker_gray"
-                            android:padding="3dp" />
-
-                        <LinearLayout
-                            android:layout_width="0dp"
-                            android:layout_height="match_parent"
-                            android:layout_weight="1"
-                            android:orientation="vertical"
-                            android:gravity="center_vertical">
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Martín López"
-                                android:textStyle="bold"
-                                android:textSize="15sp"
-                                android:textColor="#222222" />
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="DNI 28.456.123\nFECHA VTO: 01/04/2026\nMONTO: $32.450"
-                                android:textSize="12sp"
-                                android:textColor="#222222" />
-                        </LinearLayout>
-
-                        <CheckBox
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content" />
-                    </LinearLayout>
-
-                    <!-- DUPLICÁ ESTE BLOQUE Y CAMBIÁ imagen2, imagen3... -->
-                    <!-- Ejemplo rápido -->
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="105dp"
-                        android:orientation="horizontal"
-                        android:background="#F5F5F5"
-                        android:padding="8dp"
-                        android:layout_marginBottom="8dp">
-
-                        <ImageView
-                            android:layout_width="78dp"
-                            android:layout_height="78dp"
-                            android:src="@drawable/imagen2"
-                            android:scaleType="centerCrop"
-                            android:layout_marginEnd="10dp"
-                            android:contentDescription="imagen" />
-
-                        <LinearLayout
-                            android:layout_width="0dp"
-                            android:layout_height="match_parent"
-                            android:layout_weight="1"
-                            android:orientation="vertical"
-                            android:gravity="center_vertical">
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Laura Gómez"
-                                android:textStyle="bold"
-                                android:textSize="15sp" />
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="DNI 31.789.654\nFECHA VTO: 11/04/2026\nMONTO: $28.920"
-                                android:textSize="12sp" />
-                        </LinearLayout>
-
-                        <CheckBox
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content" />
-                    </LinearLayout>
-
+                        android:text="DNI 28.456.123\nFECHA VTO: 01/04/2026\nMONTO: $32.450"
+                        android:textSize="12sp"
+                        android:textColor="#222222" />
                 </LinearLayout>
 
-            </ScrollView>
+                <CheckBox
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#00A99D" />
+            </LinearLayout>
 
+            <!-- TARJETA 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="105dp"
+                android:orientation="horizontal"
+                android:background="@drawable/edit_text_bg"
+                android:padding="8dp"
+                android:layout_marginBottom="8dp">
 
-    <!-- Incluimos el componente de navegación inferior -->
+                <ImageView
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:src="@drawable/imagen2"
+                    android:scaleType="centerCrop"
+                    android:layout_marginEnd="10dp"
+                    android:contentDescription="imagen"
+                    android:background="@drawable/circle_image"
+                    android:padding="3dp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Laura Gómez"
+                        android:textStyle="bold"
+                        android:textSize="15sp"
+                        android:textColor="#222222" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="DNI 31.789.654\nFECHA VTO: 11/04/2026\nMONTO: $28.920"
+                        android:textSize="12sp"
+                        android:textColor="#222222" />
+                </LinearLayout>
+
+                <CheckBox
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#00A99D" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- NAVEGACIÓN INFERIOR -->
     <include
         android:id="@+id/bottomNavigation"
         layout="@layout/component_botton_nav"
         android:layout_width="match_parent"
         android:layout_height="wrap_content" />
-    </LinearLayout>
+
 </LinearLayout>
