@@ -1,14 +1,12 @@
 package com.silvia.ui_clubdeportivo
 
+import android.content.Intent
 import android.os.Bundle
-import android.text.Editable
-import android.text.TextWatcher
 import android.view.View
 import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
-import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.tabs.TabLayout
 
 class UsersActivity : BaseActivity() {
@@ -28,7 +26,7 @@ class UsersActivity : BaseActivity() {
         actualizarBotonesSocios()
         loadUsuarios()
     }
-    
+
     private fun loadUsuarios() {
         val lista: List<Socio> = when (tabActual) {
             0 -> when (subFiltroSocios) {
@@ -40,6 +38,7 @@ class UsersActivity : BaseActivity() {
             2 -> bloqueados
             else -> emptyList()
         }
+
         
         val result = if (textoBusqueda.isNotEmpty()) {
             lista.filter {
@@ -59,53 +58,49 @@ class UsersActivity : BaseActivity() {
         val warningLight = getColor(R.color.background)
         val successColor = getColor(R.color.success)
         val successLight = getColor(R.color.background)
-        
+
         result.forEach { socio ->
             val view = layoutInflater.inflate(R.layout.item_socio, container, false)
-            
+
             view.findViewById<TextView>(R.id.tvIniciales).text = socio.iniciales
             view.findViewById<TextView>(R.id.tvNombre).text = socio.nombre
             view.findViewById<TextView>(R.id.tvDni).text = "DNI ${socio.dni}"
             view.findViewById<TextView>(R.id.tvContacto).text = "${socio.email} · ${socio.telefono}"
-            
+
             val tvEstado = view.findViewById<TextView>(R.id.tvEstado)
             val btnAccion = view.findViewById<Button>(R.id.btnAccion)
-            
+
             val isBloqueado = socio.estado == "bloqueado"
             val isPendiente = socio.cuotaPendiente
-            
+
             when {
                 isBloqueado -> {
                     tvEstado.text = "Bloqueado"
-                    tvEstado.setBackgroundColor(errorLight)
-                    tvEstado.setTextColor(errorColor)
                     btnAccion.text = "Desbloquear"
-                    btnAccion.setBackgroundColor(successColor)
-                    btnAccion.setTextColor(getColor(R.color.text_on_primary))
-                    btnAccion.visibility = View.VISIBLE
                 }
+
                 isPendiente -> {
                     tvEstado.text = "Cuota pendiente"
-                    tvEstado.setBackgroundColor(warningLight)
-                    tvEstado.setTextColor(warningColor)
                     btnAccion.text = "Bloquear"
-                    btnAccion.setBackgroundColor(errorColor)
-                    btnAccion.setTextColor(getColor(R.color.text_on_primary))
-                    btnAccion.visibility = View.VISIBLE
                 }
+
                 else -> {
                     tvEstado.text = "Al día"
-                    tvEstado.setBackgroundColor(successLight)
-                    tvEstado.setTextColor(successColor)
                     btnAccion.visibility = View.GONE
                 }
             }
-            
+
             view.setOnClickListener { showDetailDialog(socio) }
-            btnAccion.setOnClickListener {  }
-            
+
+            btnAccion.setOnClickListener {
+                val intent = Intent(this@UsersActivity, HomeActivity::class.java)
+                startActivity(intent)
+                finish()
+            }
+
             container.addView(view)
         }
+
         
         val etBuscar = findViewById<android.widget.EditText>(R.id.etBuscar)
         val tieneResultados = result.isNotEmpty()
@@ -199,6 +194,7 @@ class UsersActivity : BaseActivity() {
             .setNegativeButton("Más opciones") { _, _ -> showOptionsDialog(socio) }
             .show()
     }
+
     
     private fun showOptionsDialog(socio: Socio) {
         val options = when (tabActual) {
@@ -213,4 +209,5 @@ class UsersActivity : BaseActivity() {
             .setNegativeButton("Cancelar", null)
             .show()
     }
+
 }
