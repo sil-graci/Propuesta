@@ -36,4 +36,7 @@
     <color name="turquesa">#00A99D</color>
     <color name="turquesa_claro">#E0F7F5</color>
 
+    <!-- SPLASH SCREEN -->
+    <color name="text_splash_screen">#8A10A0</color>
+
  </resources>

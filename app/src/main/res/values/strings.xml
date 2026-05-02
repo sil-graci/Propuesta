@@ -7,12 +7,13 @@
 
     <!-- SPLASH / WELCOME -->
     <string name="splash_logo_desc">Logo de la aplicación</string>
-    <string name="splash_saludo">Bienvenido a Vitalia</string>
+    <string name="splash_saludo">CLUB DEPORTIVO</string>
     <string name="splash_loading">Ingresando...</string>
+    <string name="splash_nombre_club">VITALIA</string>
 
     <!-- LOGIN -->
     <string name="logo_club">Logo del club deportivo</string>
-    <string name="login_title">Ingresar</string>
+    <string name="login_title">Iniciar sesión</string>
     <string name="login_usuario_hint">Usuario</string>
     <string name="login_password_hint">Contraseña</string>
     <string name="login_button">Ingresar</string>
