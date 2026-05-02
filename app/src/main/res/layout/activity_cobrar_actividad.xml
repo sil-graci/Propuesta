@@ -21,10 +21,68 @@
         android:layout_weight="1"
         android:orientation="vertical"
         android:padding="10dp"
-        android:layout_margin="8dp"
+        android:layout_margin="6dp"
         android:background="@android:color/white">
+        <TextView
+            android:id="@+id/detalle_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Detalle del Cliente"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="3dp"/>
+
+        <LinearLayout
+            android:id="@+id/cardSocio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/edit_text_bg"
+            android:clipToOutline="true"
+            android:elevation="6dp">
+
+            <ImageView
+                android:layout_width="78dp"
+                android:layout_height="78dp"
+                android:src="@drawable/imagen7"
+                android:scaleType="centerCrop"
+                android:layout_marginEnd="30dp"
+                android:contentDescription="imagen"
+                android:background="@drawable/circle_image"
+                android:padding="3dp"
+                android:clipToOutline="true"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_vertical">
 
 
+
+                <TextView
+                    android:id="@+id/txtClienteNombre"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nombre: Rosalia Herrera"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp"
+                    android:layout_marginTop="4dp"/>
+
+                <TextView
+                    android:id="@+id/txtSocioDni"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="DNI: 32.899.768"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp"
+                    android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+        </LinearLayout>
         <LinearLayout
             android:id="@+id/cardActividades"
             android:layout_width="match_parent"

@@ -41,8 +41,8 @@ class Registro : AppCompatActivity() {
             when (item.itemId) {
                 R.id.nav_registrar -> true // ya estás acá
 
-                R.id.nav_actividades -> {
-                    startActivity(Intent(this, Actividades::class.java))
+                R.id.nav_carnet -> {
+                    startActivity(Intent(this, CarnetActivity::class.java))
                     true
                 }
 

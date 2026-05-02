@@ -15,7 +15,7 @@
         android:gravity="center_vertical"
         android:padding="8dp"
         android:background="#FFFFFF">
-
+       <!--No va acá el volver
         <ImageView
             android:id="@+id/btnBack"
             android:layout_width="30dp"
@@ -23,7 +23,7 @@
             android:src="@android:drawable/ic_media_previous"
             android:layout_marginEnd="10dp"
             android:contentDescription="Volver" />
-
+        -->
         <ImageView
             android:layout_width="50dp"
             android:layout_height="50dp"

@@ -7,6 +7,7 @@ import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
+import com.google.android.material.appbar.MaterialToolbar
 import com.google.android.material.tabs.TabLayout
 
 class UsersActivity : BaseActivity() {
@@ -19,6 +20,16 @@ class UsersActivity : BaseActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_users)
+
+        // Barra AppBar para el encabezado
+        val toolbar = findViewById<MaterialToolbar>(R.id.toolbar_header)
+        toolbar.title = "Socio/No Socio"
+        // Flecha a la izquierda → vuelve atrás
+
+        toolbar.setNavigationOnClickListener {
+            startActivity(Intent(this, HomeActivity::class.java))
+            finish()   //
+        }
         
         setupTabs()
         setupBuscador()

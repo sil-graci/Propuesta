@@ -11,7 +11,7 @@
         android:title="Registrar" />
 
     <item
-        android:id="@+id/nav_actividades"
+        android:id="@+id/nav_carnet"
         android:icon="@drawable/ic_carnet"
         android:title="Carnet" />
 
