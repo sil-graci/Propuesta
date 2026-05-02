@@ -20,11 +20,11 @@
 
     <!-- REGISTRO -->
     <string name="registro_nombre_hint">Nombre</string>
-    <string name="registro_apellido_hint">Apellido</string>
-    <string name="registro_dni_hint">DNI</string>
-    <string name="registro_direccion_hint">Dirección</string>
-    <string name="registro_telefono_hint">Teléfono</string>
-    <string name="registro_correo_hint">Correo</string>
+    <string name="registro_apellido_hint">Apellido * </string>
+    <string name="registro_dni_hint">DNI * </string>
+    <string name="registro_direccion_hint">Dirección * </string>
+    <string name="registro_telefono_hint">Teléfono * </string>
+    <string name="registro_correo_hint">Correo * </string>
 
     <string name="registro_check_apto">Entregó apto físico</string>
 
