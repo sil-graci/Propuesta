@@ -21,7 +21,8 @@
             android:layout_width="30dp"
             android:layout_height="30dp"
             android:src="@android:drawable/ic_media_previous"
-            android:layout_marginEnd="10dp" />
+            android:layout_marginEnd="10dp"
+            android:contentDescription="Volver" />
 
         <ImageView
             android:layout_width="50dp"
@@ -29,7 +30,8 @@
             android:background="@drawable/circle_image"
             android:padding="4dp"
             android:scaleType="centerCrop"
-            android:src="@drawable/img" />
+            android:src="@drawable/img"
+            android:contentDescription="Logo" />
 
         <TextView
             android:layout_width="0dp"
@@ -115,6 +117,7 @@
                     android:layout_columnWeight="1"
                     android:layout_margin="4dp"
                     android:clickable="true"
+                    android:focusable="true"
                     android:foreground="?attr/selectableItemBackground"
                     app:cardBackgroundColor="@color/card_background"
                     app:cardCornerRadius="12dp"
@@ -131,6 +134,7 @@
                             android:layout_width="40dp"
                             android:layout_height="40dp"
                             android:src="@drawable/ic_group"
+                            android:contentDescription="Socios"
                             app:tint="@color/primary" />
 
                         <TextView
@@ -151,29 +155,6 @@
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
             </GridLayout>
-
-            <!-- TITULOS -->
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Clientes con Cuotas Pendientes"
-                android:textStyle="bold"
-                android:textSize="15sp"
-                android:textColor="#222222" />
-            <LinearLayout
-                android:id="@+id/containerCuotas"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Bloqueo de carnet"
-                android:textStyle="bold"
-                android:textSize="14sp"
-                android:textColor="#222222"
-                android:layout_marginBottom="4dp" />
 
             <TextView
                 android:layout_width="match_parent"
@@ -271,6 +252,150 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="DNI 31.789.654\nFECHA VTO: 11/04/2026\nMONTO: $28.920"
+                        android:textSize="12sp"
+                        android:textColor="#222222" />
+                </LinearLayout>
+
+                <CheckBox
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#00A99D" />
+            </LinearLayout>
+
+            <!-- TARJETA 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="105dp"
+                android:orientation="horizontal"
+                android:background="@drawable/edit_text_bg"
+                android:padding="8dp"
+                android:layout_marginBottom="8dp">
+
+                <ImageView
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:src="@drawable/imagen4"
+                    android:scaleType="centerCrop"
+                    android:layout_marginEnd="10dp"
+                    android:contentDescription="imagen"
+                    android:background="@drawable/circle_image"
+                    android:padding="3dp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Juan Pérez"
+                        android:textStyle="bold"
+                        android:textSize="15sp"
+                        android:textColor="#222222" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="DNI 22.445.778\nFECHA VTO: 15/04/2026\nMONTO: $27.900"
+                        android:textSize="12sp"
+                        android:textColor="#222222" />
+                </LinearLayout>
+
+                <CheckBox
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#00A99D" />
+            </LinearLayout>
+
+            <!-- TARJETA 4 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="105dp"
+                android:orientation="horizontal"
+                android:background="@drawable/edit_text_bg"
+                android:padding="8dp"
+                android:layout_marginBottom="8dp">
+
+                <ImageView
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:src="@drawable/imagen3"
+                    android:scaleType="centerCrop"
+                    android:layout_marginEnd="10dp"
+                    android:contentDescription="imagen"
+                    android:background="@drawable/circle_image"
+                    android:padding="3dp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Lucía Fernández"
+                        android:textStyle="bold"
+                        android:textSize="15sp"
+                        android:textColor="#222222" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="DNI 35.667.123\nFECHA VTO: 20/04/2026\nMONTO: $33.500"
+                        android:textSize="12sp"
+                        android:textColor="#222222" />
+                </LinearLayout>
+
+                <CheckBox
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#00A99D" />
+            </LinearLayout>
+
+            <!-- TARJETA 5 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="105dp"
+                android:orientation="horizontal"
+                android:background="@drawable/edit_text_bg"
+                android:padding="8dp"
+                android:layout_marginBottom="8dp">
+
+                <ImageView
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:src="@drawable/imagen5"
+                    android:scaleType="centerCrop"
+                    android:layout_marginEnd="10dp"
+                    android:contentDescription="imagen"
+                    android:background="@drawable/circle_image"
+                    android:padding="3dp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Pedro Gómez"
+                        android:textStyle="bold"
+                        android:textSize="15sp"
+                        android:textColor="#222222" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="DNI 29.111.555\nFECHA VTO: 25/04/2026\nMONTO: $30.700"
                         android:textSize="12sp"
                         android:textColor="#222222" />
                 </LinearLayout>

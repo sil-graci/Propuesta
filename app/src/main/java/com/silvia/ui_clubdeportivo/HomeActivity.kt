@@ -16,7 +16,6 @@ class HomeActivity : AppCompatActivity() {
 
         setupBottomNav()
         setupCardListeners()
-        cargarCuotasPendientes()
     }
 
     private fun setupBottomNav() {
@@ -49,21 +48,6 @@ class HomeActivity : AppCompatActivity() {
         }
     }
 
-    private fun cargarCuotasPendientes() {
-        val container = findViewById<android.widget.LinearLayout>(R.id.containerCuotas)
-        container.removeAllViews()
-
-        sociosConCuotaPendiente.forEach { socio ->
-            val view = layoutInflater.inflate(R.layout.item_cuota_list, container, false)
-
-            view.findViewById<TextView>(R.id.tvIniciales).text = socio.iniciales
-            view.findViewById<TextView>(R.id.tvNombre).text = socio.nombre
-            view.findViewById<TextView>(R.id.tvDni).text = "DNI: ${socio.dni}"
-            view.findViewById<TextView>(R.id.tvMonto).text = "Pendiente: $${socio.monto}"
-
-            container.addView(view)
-        }
-    }
 
     private fun setupCardListeners() {
         findViewById<android.view.View>(R.id.cardRegistro)?.setOnClickListener {
