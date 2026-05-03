@@ -22,7 +22,6 @@
         android:layout_weight="1"
         android:orientation="vertical"
         android:padding="10dp"
-        android:layout_margin="8dp"
         android:background="@android:color/white">
 
         <TextView
@@ -35,32 +34,28 @@
             android:textSize="16sp"
             android:layout_marginBottom="8dp"/>
 
-        <!-- CARD DEL SOCIO -->
+        <!-- tarjeta SOCIO -->
         <LinearLayout
-            android:id="@+id/cardDetalleSocio"
+            android:id="@+id/cardSocio"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal"
             android:padding="16dp"
-            android:layout_marginBottom="20dp"
-            android:background="@android:color/white"
-            android:elevation="6dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/edit_text_bg"
             android:clipToOutline="true"
-            android:outlineProvider="background">
+            android:elevation="6dp">
 
-            <TextView
-                android:id="@+id/txtIniciales"
-                android:layout_width="64dp"
-                android:layout_height="64dp"
-                android:gravity="center"
-                android:text="CP"
-                android:textSize="22sp"
-                android:textStyle="bold"
-                android:textColor="@color/primary_light"
-                android:background="@color/background"
-                android:clipToOutline="true"
-                android:outlineProvider="background"
-                android:layout_marginEnd="50dp"/>
+            <ImageView
+                android:layout_width="78dp"
+                android:layout_height="78dp"
+                android:src="@drawable/imagen1"
+                android:scaleType="centerCrop"
+                android:layout_marginEnd="30dp"
+                android:contentDescription="imagen"
+                android:background="@drawable/circle_image"
+                android:padding="3dp"
+                android:clipToOutline="true"/>
 
             <LinearLayout
                 android:layout_width="wrap_content"
@@ -72,7 +67,7 @@
                     android:id="@+id/txtSocioNumero"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Socio Nro"
+                    android:text="Socio Nro 10"
                     android:textColor="@color/text_primary"
                     android:textStyle="bold"
                     android:textSize="18sp"/>
@@ -81,7 +76,7 @@
                     android:id="@+id/txtSocioNombre"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Nombre"
+                    android:text="Nombre: Martín López"
                     android:textColor="@color/text_primary"
                     android:textSize="16sp"
                     android:layout_marginTop="4dp"/>
@@ -90,7 +85,7 @@
                     android:id="@+id/txtSocioDni"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="DNI"
+                    android:text="DNI: 28.456.123"
                     android:textColor="@color/text_primary"
                     android:textSize="14sp"
                     android:layout_marginTop="2dp"/>
@@ -105,11 +100,10 @@
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:padding="16dp"
-            android:layout_marginBottom="20dp"
-            android:background="@android:color/white"
+            android:layout_marginBottom="8dp"
             android:elevation="4dp"
-            android:clipToOutline="true"
-            android:outlineProvider="background">
+            android:background="@drawable/edit_text_bg"
+            android:clipToOutline="true">
 
             <TextView
                 android:id="@+id/monto_label"
@@ -160,10 +154,9 @@
             android:orientation="vertical"
             android:padding="8dp"
             android:layout_marginBottom="20dp"
-            android:background="@android:color/white"
             android:elevation="4dp"
-            android:clipToOutline="true"
-            android:outlineProvider="background">
+            android:background="@drawable/edit_text_bg"
+            android:clipToOutline="true">
 
             <TextView
                 android:id="@+id/formaPago_label"
@@ -224,8 +217,6 @@
     <!-- Bottom Nav -->
     <include
         android:id="@+id/bottom_navigation"
-        layout="@layout/component_botton_nav"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
+        layout="@layout/component_botton_nav"/>
 
 </LinearLayout>

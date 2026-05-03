@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/edit_text_bg">
+
+    <EditText
+        android:id="@+id/dniInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Número de DNI"
+        android:inputType="number"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <RadioGroup
+        android:id="@+id/rdTipoSocio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <RadioButton
+            android:id="@+id/radioSocio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Socio" />
+
+        <RadioButton
+            android:id="@+id/radioNoSocio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No socio"
+            android:layout_marginStart="20dp" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnBuscar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Buscar"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>

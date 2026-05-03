@@ -15,7 +15,7 @@
         android:gravity="center_vertical"
         android:padding="8dp"
         android:background="#FFFFFF">
-
+       <!--No va acá el volver
         <ImageView
             android:id="@+id/btnBack"
             android:layout_width="30dp"
@@ -23,7 +23,7 @@
             android:src="@android:drawable/ic_media_previous"
             android:layout_marginEnd="10dp"
             android:contentDescription="Volver" />
-
+        -->
         <ImageView
             android:layout_width="50dp"
             android:layout_height="50dp"
@@ -128,14 +128,14 @@
                         android:layout_height="40dp"
                         android:src="@drawable/ic_group"
                         android:contentDescription="Socios"
-                        app:tint="@color/primary" />
+                        app:tint="@color/turquesa" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
                         android:text="@string/home_socios_title"
-                        android:textColor="@color/text_primary"
+                        android:textColor="@color/turquesa"
                         android:textSize="14sp"
                         android:textStyle="bold" />
 
@@ -143,7 +143,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/home_socios_subtitle"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="@color/turquesa"
                         android:textSize="12sp" />
                 </LinearLayout>
             </GridLayout>

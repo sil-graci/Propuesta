@@ -6,27 +6,32 @@
     android:orientation="vertical"
     android:background="@color/background">
 
-    <!-- Header -->
+    <!-- Barra de superior (Header) CAMBIAR TITULO -->
     <include
         android:id="@+id/toolbar_header"
         layout="@layout/component_header"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
+        android:layout_height="wrap_content"/>
+
 
     <!-- FILTRO SIMPLE -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:padding="8dp">
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="8dp"
+        android:background="@color/card_background">
 
         <Button
             android:id="@+id/btnSocios"
             android:layout_width="0dp"
             android:layout_height="40dp"
             android:layout_weight="1"
-            android:text="Socios"
-            android:textAllCaps="false"/>
+            android:text="@string/socios_tab_socios"
+            android:textSize="12sp"
+            android:textAllCaps="false"
+            android:textColor="@color/turquesa"/>
 
         <Button
             android:id="@+id/btnNoSocios"
@@ -34,8 +39,10 @@
             android:layout_height="40dp"
             android:layout_weight="1"
             android:layout_marginStart="4dp"
-            android:text="No socios"
-            android:textAllCaps="false"/>
+            android:text="@string/socios_tab_no_socios"
+            android:textSize="12sp"
+            android:textAllCaps="false"
+            android:textColor="@color/turquesa"/>
 
         <Button
             android:id="@+id/btnBloqueados"
@@ -43,8 +50,10 @@
             android:layout_height="40dp"
             android:layout_weight="1"
             android:layout_marginStart="4dp"
-            android:text="Bloqueados"
-            android:textAllCaps="false"/>
+            android:text="@string/socios_tab_bloqueados"
+            android:textSize="12sp"
+            android:textAllCaps="false"
+            android:textColor="@color/turquesa"/>
 
     </LinearLayout>
 
@@ -56,8 +65,8 @@
         android:layout_marginHorizontal="16dp"
         android:layout_marginTop="8dp"
         android:hint="@string/socios_buscar_hint"
-        android:textColorHint="@color/text_secondary"
-        android:textColor="@color/text_primary"
+        android:textColorHint="@color/gray"
+        android:textColor="@color/gray"
         android:background="@android:color/white"
         android:padding="10dp"
         android:drawableStart="@android:drawable/ic_menu_search"
@@ -96,8 +105,9 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:gravity="center"
+            android:textSize="20sp"
             android:text="@string/socios_empty"
-            android:textColor="@color/text_secondary"
+            android:textColor="@color/gray"
             android:visibility="gone"/>
 
     </LinearLayout>

@@ -3,11 +3,8 @@ package com.silvia.ui_clubdeportivo
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
-import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 import com.google.android.material.appbar.MaterialToolbar
 import com.google.android.material.bottomnavigation.BottomNavigationView
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
@@ -25,7 +22,7 @@ class CobrarActividadActivity : AppCompatActivity() {
 
         // Flecha a la izquierda → vuelve atrás
         toolbar.setNavigationOnClickListener {
-            onBackPressedDispatcher.onBackPressed()
+            startActivity(Intent(this, HomeActivity::class.java))
         }
 
 
@@ -37,14 +34,7 @@ class CobrarActividadActivity : AppCompatActivity() {
 
         bottomNav.setOnItemSelectedListener { item ->
             when (item.itemId) {
-                R.id.nav_registrar -> {
-                    startActivity(Intent(this, Registro::class.java))
-                    true
-                }
-                R.id.nav_actividades-> {
-                    startActivity(Intent(this, Actividades::class.java))
-                    true
-                }
+                //Solo va a Home
                 R.id.nav_home-> {
                     startActivity(Intent(this, HomeActivity::class.java))
                     true
@@ -61,9 +51,18 @@ class CobrarActividadActivity : AppCompatActivity() {
                 .setTitle("Confirmar")
                 .setMessage("¿Confirma el pago?")
                 .setPositiveButton("Si") { _, _ ->
-                    val intent = Intent(this, CobroActividadOkActivity::class.java)
+                    val dialog = MaterialAlertDialogBuilder(this)
+                        .setIcon(R.drawable.exitoso)
+                        .setTitle("Pago exitoso")
+                        .setMessage("El pago se registró correctamente.")
 
-                    startActivity(intent)
+                        .setPositiveButton("Aceptar") { _, _ ->
+                            val intent = Intent(this, HomeActivity::class.java)
+                            startActivity(intent)
+                        }
+                        .create()
+
+                    dialog.show()
                 }
                 .setNegativeButton("No", null)
                 .show()

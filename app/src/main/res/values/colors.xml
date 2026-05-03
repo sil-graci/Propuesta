@@ -10,6 +10,9 @@
     <color name="accent">#FF9800</color>
     <color name="accent_dark">#F57C00</color>
 
+    <color name="dark_gray">#37393f</color>
+    <color name="gray">#BCBDC1</color>
+
     <!-- Status Colors -->
     <color name="success">#4CAF50</color>
     <color name="warning">#FFC107</color>
@@ -19,7 +22,7 @@
     <color name="background">#F5F5F5</color>
     <color name="card_background">#FFFFFF</color>
 
-    <!-- Text Colors -->
+    <!-- Text Colors -->https://encycolorpedia.es/37393f
     <!-- colores anteriores
     <color name="text_primary">#212121</color>
     <color name="text_secondary">#757575</color>   -->
@@ -35,5 +38,8 @@
     <!-- colores Fede -->
     <color name="turquesa">#00A99D</color>
     <color name="turquesa_claro">#E0F7F5</color>
+
+    <!-- SPLASH SCREEN -->
+    <color name="text_splash_screen">#8A10A0</color>
 
  </resources>

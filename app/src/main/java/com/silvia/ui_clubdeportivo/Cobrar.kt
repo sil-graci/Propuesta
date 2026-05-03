@@ -1,18 +1,14 @@
 package com.silvia.ui_clubdeportivo
 
+import android.app.AlertDialog
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
 import android.widget.Button
 import android.widget.EditText
-import android.widget.LinearLayout
 import android.widget.RadioGroup
-import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 import com.google.android.material.appbar.MaterialToolbar
 import com.google.android.material.bottomnavigation.BottomNavigationView
 
@@ -25,11 +21,12 @@ class Cobrar : AppCompatActivity() {
         // Barra AppBar para el encabezado
         val toolbar = findViewById<MaterialToolbar>(R.id.toolbar_header)
         toolbar.title = "Cobrar"
-        setSupportActionBar(toolbar)
+
 
         // Flecha a la izquierda → vuelve atrás
         toolbar.setNavigationOnClickListener {
-            onBackPressedDispatcher.onBackPressed()
+            startActivity(Intent(this, HomeActivity::class.java))
+            finish()   // NO  vuelve a la activity Cobrar
         }
 
         //Barra de Navegacion inferior
@@ -44,85 +41,72 @@ class Cobrar : AppCompatActivity() {
                     startActivity(Intent(this, Registro::class.java))
                     true
                 }
-                R.id.nav_actividades-> {
-                    startActivity(Intent(this, Actividades::class.java))
+
+                R.id.nav_carnet -> {
+                    startActivity(Intent(this, CarnetActivity::class.java))
                     true
                 }
-                R.id.nav_home-> {
+
+                R.id.nav_home -> {
                     startActivity(Intent(this, HomeActivity::class.java))
                     true
                 }
+
                 else -> false
             }
         }
-        //defino variables antes de buscar
-        val dniInput = findViewById<EditText>(R.id.dniInput)
-        val contenedorDatos = findViewById<LinearLayout>(R.id.contenedorDatosSocio)
-        val txtNombre = findViewById<TextView>(R.id.txtNombreSocio)
-        val txtDni = findViewById<TextView>(R.id.txtDniSocio)
-        val txtEstado = findViewById<TextView>(R.id.txtEstadoSocio)
-        val txtVencimiento = findViewById<TextView>(R.id.txtVencimientoSocio)
-        val txtCuotaPendiente = findViewById<TextView>(R.id.txtCuotaPendiente)
+        //configuro el cuadro de dialogo
+        val view = layoutInflater.inflate(R.layout.dialog_buscar_socio, null)
 
+        val dialog = AlertDialog.Builder(this)
+            .setView(view)
+            .setCancelable(false)
+            .create()
 
+        // que el usuario pueda salir del popup
+        dialog.setCancelable(true)
+        dialog.setCanceledOnTouchOutside(true)
 
+        // Si el usuario toca atrás o afuera → volver al Home
+        dialog.setOnCancelListener {
+            startActivity(Intent(this, HomeActivity::class.java))
+            finish()   // NO  vuelve a la activity Cobrar
+        }
+        dialog.show()
         // Accionar boton de ID
-        val botonBuscar = findViewById<Button>(R.id.btnBuscar)
 
+        val botonBuscar = view.findViewById<Button>(R.id.btnBuscar)
 
+        // Comparar socio/no socio
+        val rdTipoSocio = view.findViewById<RadioGroup>(R.id.rdTipoSocio)
+        val dniInput = view.findViewById<EditText>(R.id.dniInput)
         botonBuscar.setOnClickListener {
-
+            //valido dni
             val dniIngresado = dniInput.text.toString().trim()
 
             if (dniIngresado.isEmpty()) {
-                Toast.makeText(this, "Ingresá un DNI", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, "Debe ingresar un DNI válido", Toast.LENGTH_SHORT).show()
                 return@setOnClickListener
             }
 
-            // Buscar socio por DNI
-            val socioEncontrado = allSocios.find {   it.dni.startsWith(dniIngresado)}
+            //valido tipo socio
+            val seleccionado = rdTipoSocio.checkedRadioButtonId
 
-            if (socioEncontrado == null) {
-                Toast.makeText(this, "No existe un socio con ese DNI", Toast.LENGTH_LONG).show()
-                contenedorDatos.visibility = View.GONE
-                return@setOnClickListener
-            }
-
-            // Mostrar datos del socio
-            contenedorDatos.visibility = View.VISIBLE
-            txtNombre.text = "Nombre: ${socioEncontrado.nombre}"
-            txtDni.text = "DNI: ${socioEncontrado.dni}"
-            txtEstado.text = "Estado: ${socioEncontrado.estado}"
-            txtVencimiento.text = "Vencimiento: ${socioEncontrado.fechaVencimiento.ifEmpty { "No aplica" }}"
-            txtCuotaPendiente.text = if (socioEncontrado.cuotaPendiente)
-                "Cuota pendiente: Sí (${socioEncontrado.monto})"
-            else
-                "Cuota pendiente: No"
-
-
-
-            if (socioEncontrado.tipo == "socio") {
+            if (seleccionado == R.id.radioSocio) {
                 val intent = Intent(this, CobrarCuotaActivity::class.java)
-                intent.putExtra("socioId", socioEncontrado.id)
                 startActivity(intent)
-            }
+                dialog.dismiss()   // cerrar acá
+                finish()   // NO  vuelve a la activity Cobrar
 
-            else {
+            } else if (seleccionado == R.id.radioNoSocio) {
                 val intent = Intent(this, CobrarActividadActivity::class.java)
-                intent.putExtra("socioId", socioEncontrado.id)
                 startActivity(intent)
+                finish()   // NO  vuelve a la activity Cobrar
+
+            } else {
+                Toast.makeText(this, "Debe seleccionar Socio o No Socio", Toast.LENGTH_LONG).show()
+
             }
         }
-
     }
-    //Inicializo el contenedor y el DNI
-    override fun onResume() {
-        super.onResume()
-        val contenedorDatos = findViewById<LinearLayout>(R.id.contenedorDatosSocio)
-        val dniInput = findViewById<EditText>(R.id.dniInput)
-
-        contenedorDatos.visibility = View.GONE
-        dniInput.text.clear()
-    }
-
 }

@@ -5,31 +5,34 @@ import android.os.Bundle
 import android.view.View
 import android.widget.Button
 import android.widget.EditText
+import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 import com.google.android.material.appbar.MaterialToolbar
 import com.google.android.material.bottomnavigation.BottomNavigationView
 
-class Actividades : AppCompatActivity() {
+class CarnetActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        setContentView(R.layout.activity_actividades)
+        setContentView(R.layout.activity_carnet)
 
         // Barra AppBar para el encabezado
         val toolbar = findViewById<MaterialToolbar>(R.id.toolbar_header)
         toolbar.title = "Emisión de Carnet"
-        setSupportActionBar(toolbar)
-        toolbar.setNavigationOnClickListener { onBackPressedDispatcher.onBackPressed() }
+        // Flecha a la izquierda → vuelve atrás
+
+        toolbar.setNavigationOnClickListener {
+            startActivity(Intent(this, HomeActivity::class.java))
+            finish()   //
+        }
 
         // Bottom Nav
         val bottomNav = findViewById<BottomNavigationView>(R.id.bottom_navigation)
-        bottomNav.selectedItemId = R.id.nav_actividades
+        bottomNav.selectedItemId = R.id.nav_carnet
 
         bottomNav.setOnItemSelectedListener { item ->
             when (item.itemId) {
@@ -63,38 +66,7 @@ class Actividades : AppCompatActivity() {
             val dniIngresado = dniInput.text.toString().trim()
 
             if (dniIngresado.isEmpty()) {
-                Toast.makeText(this, "Ingrese un DNI válido", Toast.LENGTH_SHORT).show()
-                return@setOnClickListener
-            }
-
-            val socio = allSocios.find { it.dni == dniIngresado }
-
-            if (socio == null) {
-                Toast.makeText(this, "No se encontró ningún socio con ese DNI", Toast.LENGTH_SHORT).show()
-                return@setOnClickListener
-            }
-
-            // 1. No socio
-            if (socio.tipo == "no_socio") {
-                Toast.makeText(this, "No se emite carnet para no socios", Toast.LENGTH_LONG).show()
-                return@setOnClickListener
-            }
-
-            // 2. Cuota pendiente (usando allCobros)
-            val tienePendiente = allCobros.any {
-                it.socioId == socio.id && it.estado == "pendiente"
-            }
-
-            if (tienePendiente) {
-                Toast.makeText(this, "El socio tiene cuotas pendientes. No se puede emitir el carnet", Toast.LENGTH_LONG).show()
-                return@setOnClickListener
-            }
-
-            // 3. Carnet emitido
-            val carnet = carnetEmitidos.find { it.socioId == socio.id }
-
-            if (carnet == null) {
-                Toast.makeText(this, "Este socio no tiene carnet emitido", Toast.LENGTH_LONG).show()
+                Toast.makeText(this, "Ingresá un DNI", Toast.LENGTH_SHORT).show()
                 return@setOnClickListener
             }
 
@@ -103,15 +75,23 @@ class Actividades : AppCompatActivity() {
 
 
             findViewById<TextView>(R.id.txtNumeroCarnet).text =
-                "N° de Carnet: ${carnet.nrocarnet}"
+                "N° de Carnet: 10"
 
-            findViewById<TextView>(R.id.txtNombre).text = socio.nombre
-            findViewById<TextView>(R.id.txtDni).text = "DNI: ${socio.dni}"
+            findViewById<TextView>(R.id.txtNombre).text = "Martín López"
+            findViewById<TextView>(R.id.txtDni).text = "DNI: $dniIngresado"
             findViewById<TextView>(R.id.txtFechaEmision).text =
-                "Fecha de emisión: ${carnet.fechaEmision}"
+                "Fecha de emisión: 14/10/2025"
             findViewById<TextView>(R.id.txtFechaVencimiento).text =
-                "Fecha de vencimiento: ${carnet.fechaVencimiento}"
+                "Fecha de vencimiento: 4/10/2026"
+
+
+
         }
+        val icon = findViewById<ImageView>(R.id.btnDescargar)
+        icon.setOnClickListener {
+            Toast.makeText(this, "Archivo descargado exitosamente", Toast.LENGTH_LONG).show()
+        }
+
     }
 
 }

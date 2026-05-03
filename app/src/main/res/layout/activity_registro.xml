@@ -16,7 +16,6 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:background="@drawable/fondo_tono_amarillo"
         android:gravity="center"
         android:orientation="vertical">
 
@@ -57,10 +56,10 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:minHeight="48dp"
-                    android:hint="@string/registro_nombre_hint"
-                    android:autofillHints="username"
-                    android:inputType="text"
-                    android:layout_marginBottom="10dp" />
+                    android:padding="12dp"
+                    android:background="@drawable/edittext_estilo"
+                    android:hint="@string/form_nombre_hint"
+                    android:layout_marginBottom="10dp"/>
 
                 <!-- APELLIDO -->
                 <EditText
@@ -68,6 +67,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:background="@drawable/edittext_estilo"
                     android:hint="@string/registro_apellido_hint"
                     android:autofillHints="userSurname"
                     android:inputType="text"
@@ -79,6 +80,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:background="@drawable/edittext_estilo"
                     android:hint="@string/registro_dni_hint"
                     android:autofillHints="userDNI"
                     android:inputType="number"
@@ -90,6 +93,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:background="@drawable/edittext_estilo"
                     android:hint="@string/registro_direccion_hint"
                     android:autofillHints="userAddress"
                     android:inputType="text"
@@ -101,6 +106,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:background="@drawable/edittext_estilo"
                     android:hint="@string/registro_telefono_hint"
                     android:inputType="phone"
                     android:layout_marginBottom="10dp" />
@@ -111,6 +118,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:background="@drawable/edittext_estilo"
                     android:hint="@string/registro_correo_hint"
                     android:inputType="textEmailAddress"
                     android:layout_marginBottom="10dp" />

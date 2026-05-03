@@ -2,7 +2,6 @@ package com.silvia.ui_clubdeportivo
 
 import android.content.Intent
 import android.os.Bundle
-import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.bottomnavigation.BottomNavigationView
@@ -31,8 +30,8 @@ class HomeActivity : AppCompatActivity() {
                     true
                 }
 
-                R.id.nav_actividades -> {
-                    startActivity(Intent(this, Actividades::class.java))
+                R.id.nav_carnet -> {
+                    startActivity(Intent(this, CarnetActivity::class.java))
                     true
                 }
 

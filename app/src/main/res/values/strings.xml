@@ -7,23 +7,24 @@
 
     <!-- SPLASH / WELCOME -->
     <string name="splash_logo_desc">Logo de la aplicación</string>
-    <string name="splash_saludo">Bienvenido a Vitalia</string>
+    <string name="splash_saludo">CLUB DEPORTIVO</string>
     <string name="splash_loading">Ingresando...</string>
+    <string name="splash_nombre_club">VITALIA</string>
 
     <!-- LOGIN -->
     <string name="logo_club">Logo del club deportivo</string>
-    <string name="login_title">Ingresar</string>
+    <string name="login_title">Iniciar sesión</string>
     <string name="login_usuario_hint">Usuario</string>
     <string name="login_password_hint">Contraseña</string>
     <string name="login_button">Ingresar</string>
 
     <!-- REGISTRO -->
     <string name="registro_nombre_hint">Nombre</string>
-    <string name="registro_apellido_hint">Apellido</string>
-    <string name="registro_dni_hint">DNI</string>
-    <string name="registro_direccion_hint">Dirección</string>
-    <string name="registro_telefono_hint">Teléfono</string>
-    <string name="registro_correo_hint">Correo</string>
+    <string name="registro_apellido_hint">Apellido * </string>
+    <string name="registro_dni_hint">DNI * </string>
+    <string name="registro_direccion_hint">Dirección * </string>
+    <string name="registro_telefono_hint">Teléfono * </string>
+    <string name="registro_correo_hint">Correo * </string>
 
     <string name="registro_check_apto">Entregó apto físico</string>
 
@@ -49,10 +50,6 @@
     <string name="socios_tab_socios">Socios</string>
     <string name="socios_tab_no_socios">No Socios</string>
     <string name="socios_tab_bloqueados">Bloqueados</string>
-
-    <string name="socios_subtab_todos">Todos</string>
-    <string name="socios_subtab_al_dia">Al día</string>
-    <string name="socios_subtab_pendientes">Pendientes</string>
 
     <string name="socios_buscar_hint">Buscar por nombre o DNI...</string>
 

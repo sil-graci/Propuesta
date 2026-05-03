@@ -6,14 +6,29 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:gravity="center"
-    android:background="@drawable/fondo_ondeado">
+    android:background="@color/white">
 
-    <ImageView
+    <!-- Texto de título -->
+    <TextView
+        android:id="@+id/textSaludo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/splash_saludo"
+        android:textColor="@color/text_splash_screen"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <com.google.android.material.imageview.ShapeableImageView
         android:id="@+id/logo"
         android:layout_width="150dp"
         android:layout_height="150dp"
         android:src="@drawable/iconoclub"
-        android:contentDescription="@string/splash_logo_desc"/>
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/splash_logo_desc"
+        android:background="@drawable/circle_image"
+        app:strokeWidth="2dp"
+        app:strokeColor="@color/turquesa"/>
 
     <!-- Animación Lottie -->
     <com.airbnb.lottie.LottieAnimationView
@@ -25,16 +40,15 @@
         app:lottie_autoPlay="true"
         app:lottie_loop="true" />
 
-    <!-- Texto de saludo -->
+
+    <!-- Nombre del club -->
     <TextView
-        android:id="@+id/textSaludo"
+        android:id="@+id/tvNombreClub"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/splash_saludo"
-        android:textColor="@color/white"
-        android:textSize="20sp"
-        android:textStyle="bold"
-        android:layout_marginBottom="10dp" />
+        android:text="@string/splash_nombre_club"
+        android:textColor="@color/text_splash_screen"
+        android:textSize="24sp" />
 
     <!-- Texto de carga -->
     <TextView
@@ -42,7 +56,8 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/splash_loading"
-        android:textColor="@color/white"
-        android:textSize="18sp" />
+        android:textColor="@color/text_splash_screen"
+        android:textSize="18sp"
+        android:layout_marginTop="12dp"/>
 
 </LinearLayout>
