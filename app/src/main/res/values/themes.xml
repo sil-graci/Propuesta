@@ -19,7 +19,8 @@
 
     <!-- Estilo general del Toolbar -->
     <style name="App.Custom.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
-        <item name="android:color">@color/primary_light</item>
+
+        <item name="android:color">@color/turquesa_claro</item>
 
     </style>
 
