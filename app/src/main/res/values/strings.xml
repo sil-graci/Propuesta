@@ -51,10 +51,6 @@
     <string name="socios_tab_no_socios">No Socios</string>
     <string name="socios_tab_bloqueados">Bloqueados</string>
 
-    <string name="socios_subtab_todos">Todos</string>
-    <string name="socios_subtab_al_dia">Al día</string>
-    <string name="socios_subtab_pendientes">Pendientes</string>
-
     <string name="socios_buscar_hint">Buscar por nombre o DNI...</string>
 
     <string name="socios_empty">No hay usuarios para mostrar</string>

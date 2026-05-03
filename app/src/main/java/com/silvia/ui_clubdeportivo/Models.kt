@@ -20,7 +20,8 @@ data class Socio(
     val cuotaPendiente: Boolean = false,
     val monto: Double = 0.0,
     val tipo: String = "socio",
-    val fechaVencimiento: String = ""
+    val fechaVencimiento: String = "",
+    val avatarUrl: String = ""
 ) {
     val iniciales: String
         get() = nombre.split(" ").take(2).mapNotNull { it.firstOrNull()?.uppercaseChar() }.joinToString("")

@@ -13,107 +13,65 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"/>
 
-    <!-- TABS -->
-    <com.google.android.material.tabs.TabLayout
-        android:id="@+id/tabLayout"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:background="@color/card_background"
-        app:tabSelectedTextColor="@color/primary"
-        app:tabTextColor="@color/text_secondary"
-        app:tabIndicatorColor="@color/primary"
-        app:tabMode="fixed"
-        app:tabGravity="fill">
 
-        <com.google.android.material.tabs.TabItem
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/socios_tab_socios"/>
-
-        <com.google.android.material.tabs.TabItem
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-
-            android:text="@string/socios_tab_no_socios"/>
-
-        <com.google.android.material.tabs.TabItem
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/socios_tab_bloqueados"/>
-
-    </com.google.android.material.tabs.TabLayout>
-
-    <!-- SUBTABS for Socios -->
+    <!-- FILTRO SIMPLE -->
     <LinearLayout
-        android:id="@+id/lySubTabs"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:paddingHorizontal="8dp"
-        android:paddingVertical="8dp"
-        android:background="@color/card_background">
+        android:padding="8dp">
 
         <Button
-            android:id="@+id/btnTodos"
+            android:id="@+id/btnSocios"
             android:layout_width="0dp"
-            android:layout_height="36dp"
+            android:layout_height="40dp"
             android:layout_weight="1"
-            android:text="@string/socios_subtab_todos"
-            android:textSize="11sp"
+            android:text="@string/socios_tab_socios"
+            android:textSize="12sp"
             android:textAllCaps="false"
-            android:textColor="@color/primary"/>
+            android:textColor="@color/turquesa"/>
 
         <Button
-            android:id="@+id/btnAlDia"
+            android:id="@+id/btnNoSocios"
             android:layout_width="0dp"
-            android:layout_height="36dp"
+            android:layout_height="40dp"
             android:layout_weight="1"
             android:layout_marginStart="4dp"
-            android:text="@string/socios_subtab_al_dia"
-            android:textSize="11sp"
+            android:text="@string/socios_tab_no_socios"
+            android:textSize="12sp"
             android:textAllCaps="false"
-            android:textColor="@color/primary"/>
+            android:textColor="@color/turquesa"/>
 
         <Button
-            android:id="@+id/btnPendientes"
+            android:id="@+id/btnBloqueados"
             android:layout_width="0dp"
-            android:layout_height="36dp"
+            android:layout_height="40dp"
             android:layout_weight="1"
             android:layout_marginStart="4dp"
-            android:text="@string/socios_subtab_pendientes"
-            android:textSize="11sp"
+            android:text="@string/socios_tab_bloqueados"
+            android:textSize="12sp"
             android:textAllCaps="false"
-            android:textColor="@color/primary"/>
+            android:textColor="@color/turquesa"/>
 
     </LinearLayout>
 
     <!-- BUSCADOR -->
-    <androidx.cardview.widget.CardView
+    <EditText
+        android:id="@+id/etBuscar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="16dp"
         android:layout_marginTop="8dp"
-        app:cardCornerRadius="8dp"
-        app:cardElevation="2dp"
-        app:cardBackgroundColor="@android:color/white"
-        xmlns:app="http://schemas.android.com/apk/res-auto">
-
-        <EditText
-            android:id="@+id/etBuscar"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="@string/socios_buscar_hint"
-            android:textColorHint="@color/text_secondary"
-            android:textColor="@color/text_primary"
-            android:padding="10dp"
-            android:background="@android:color/white"
-            android:drawableStart="@android:drawable/ic_menu_search"
-            android:drawablePadding="8dp"
-            android:inputType="text"
-            android:imeOptions="actionSearch"
-            android:singleLine="true"/>
-
-    </androidx.cardview.widget.CardView>
+        android:hint="@string/socios_buscar_hint"
+        android:textColorHint="@color/gray"
+        android:textColor="@color/gray"
+        android:background="@android:color/white"
+        android:padding="10dp"
+        android:drawableStart="@android:drawable/ic_menu_search"
+        android:drawablePadding="8dp"
+        android:inputType="text"
+        android:imeOptions="actionSearch"
+        android:singleLine="true"/>
 
     <!-- CONTENT AREA -->
     <LinearLayout
@@ -145,8 +103,9 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:gravity="center"
+            android:textSize="20sp"
             android:text="@string/socios_empty"
-            android:textColor="@color/text_secondary"
+            android:textColor="@color/gray"
             android:visibility="gone"/>
 
     </LinearLayout>
