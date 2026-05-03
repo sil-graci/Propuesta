@@ -23,4 +23,8 @@
 
     </style>
 
+    <style name="circleImage">
+        <item name="android:background">@drawable/circle_image</item>
+    </style>
+
 </resources>
