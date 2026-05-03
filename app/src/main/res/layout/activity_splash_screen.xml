@@ -26,7 +26,7 @@
         android:src="@drawable/iconoclub"
         android:scaleType="centerCrop"
         android:contentDescription="@string/splash_logo_desc"
-        android:background="@drawable/circle_image"
+        app:shapeAppearanceOverlay="@style/circleImage"
         app:strokeWidth="2dp"
         app:strokeColor="@color/turquesa"/>
 

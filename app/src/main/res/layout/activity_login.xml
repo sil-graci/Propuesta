@@ -23,7 +23,7 @@
             android:src="@drawable/iconoclub"
             android:scaleType="centerCrop"
             android:contentDescription="@string/logo_club"
-             android:background="@drawable/circle_image"
+            app:shapeAppearanceOverlay="@style/circleImage"
             app:strokeWidth="2dp"
             app:strokeColor="@color/turquesa"/>
 
