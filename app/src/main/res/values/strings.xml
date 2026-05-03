@@ -13,10 +13,10 @@
 
     <!-- LOGIN -->
     <string name="logo_club">Logo del club deportivo</string>
-    <string name="login_title">Iniciar sesión</string>
+<!--    <string name="login_title">Iniciar sesión</string>-->
     <string name="login_usuario_hint">Usuario</string>
     <string name="login_password_hint">Contraseña</string>
-    <string name="login_button">Ingresar</string>
+    <string name="login_button">Iniciar sesión</string>
 
     <!-- REGISTRO -->
     <string name="registro_nombre_hint">Nombre</string>
