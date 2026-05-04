@@ -4,7 +4,9 @@ import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.CheckBox
+import android.widget.EditText
 import android.widget.LinearLayout
+import android.widget.RadioGroup
 import android.widget.TextView
 import com.google.android.material.bottomnavigation.BottomNavigationView
 import androidx.activity.enableEdgeToEdge
@@ -74,6 +76,32 @@ class Registro : AppCompatActivity() {
         }
 
         botonRegistrar.setOnClickListener {
+            val nombre = findViewById<EditText>(R.id.campoNombre)
+            val apellido = findViewById<EditText>(R.id.campoApellido)
+            val dni = findViewById<EditText>(R.id.campoDni)
+            val direccion = findViewById<EditText>(R.id.campoDireccion)
+            val telefono = findViewById<EditText>(R.id.campoTelefono)
+            val correo = findViewById<EditText>(R.id.campoCorreo)
+            val radioGroup = findViewById<RadioGroup>(R.id.radioGroupTipo)
+
+
+            if (nombre.text.toString().isEmpty() ||
+                apellido.text.toString().isEmpty() ||
+                dni.text.toString().isEmpty() ||
+                direccion.text.toString().isEmpty() ||
+                telefono.text.toString().isEmpty() ||
+                correo.text.toString().isEmpty()
+
+                ) {
+                Toast.makeText(this, "Debe completar los campos obligatorios", Toast.LENGTH_SHORT).show()
+                return@setOnClickListener
+
+            }
+
+            if (radioGroup.checkedRadioButtonId == -1) {
+                Toast.makeText(this, "Debe seleccionar Socio o No socio", Toast.LENGTH_SHORT).show()
+                return@setOnClickListener
+            }
             MaterialAlertDialogBuilder(this)
                 .setTitle("Confirmar registro")
                 .setMessage("¿Desea registrar este socio/no socio?")

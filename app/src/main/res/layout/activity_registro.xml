@@ -2,6 +2,7 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:orientation="vertical">
 
     <!-- Barra de superior (Header) CAMBIAR TITULO -->
@@ -70,7 +71,7 @@
                     android:background="@drawable/edittext_estilo"
                     android:hint="@string/registro_dni_hint"
                     android:autofillHints="userDNI"
-                    android:inputType="number"
+                    android:inputType="text"
                     android:layout_marginBottom="10dp" />
 
                 <!-- DIRECCIÓN -->
@@ -123,7 +124,8 @@
                         android:id="@+id/checkApto"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/registro_check_apto" />
+                        android:text="@string/registro_check_apto"
+                        android:buttonTint="@color/turquesa" />
 
                     <!-- ESPACIO  -->
                     <View
@@ -175,14 +177,16 @@
                         android:id="@+id/radioSocio"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/registro_radio_socio" />
+                        android:text="@string/registro_radio_socio"
+                        app:buttonTint="@color/turquesa"/>
 
                     <RadioButton
                         android:id="@+id/radioNoSocio"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/registro_radio_no_socio"
-                        android:layout_marginStart="20dp" />
+                        android:layout_marginStart="20dp"
+                        app:buttonTint="@color/turquesa"/>
                 </RadioGroup>
 
                 <Button
