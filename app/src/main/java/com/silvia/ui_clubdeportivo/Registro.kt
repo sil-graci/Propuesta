@@ -3,6 +3,9 @@ package com.silvia.ui_clubdeportivo
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
+import android.widget.CheckBox
+import android.widget.LinearLayout
+import android.widget.TextView
 import com.google.android.material.bottomnavigation.BottomNavigationView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
@@ -54,6 +57,19 @@ class Registro : AppCompatActivity() {
                 }
 
                 else -> false
+            }
+        }
+
+        val layoutCargarApto = findViewById<LinearLayout>(R.id.layoutCargarApto)
+        val txtCargarApto = findViewById<TextView>(R.id.txtCargarApto)
+        val checkApto = findViewById<CheckBox>(R.id.checkApto)
+
+        layoutCargarApto.setOnClickListener {
+            if (!checkApto.isChecked) {
+                Toast.makeText(this, "Primero debe marcar 'Apto físico'", Toast.LENGTH_SHORT).show()
+            } else {
+                Toast.makeText(this, "PDF cargado", Toast.LENGTH_SHORT).show()
+                txtCargarApto.text = "Archivo cargado ✔"
             }
         }
 

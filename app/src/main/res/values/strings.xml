@@ -26,7 +26,8 @@
     <string name="registro_telefono_hint">Teléfono * </string>
     <string name="registro_correo_hint">Correo * </string>
 
-    <string name="registro_check_apto">Entregó apto físico</string>
+    <string name="registro_check_apto">Apto físico</string>
+    <string name="registro_cargar_apto">Cargar archivo</string>
 
     <string name="registro_radio_socio">Socio</string>
     <string name="registro_radio_no_socio">No socio</string>
