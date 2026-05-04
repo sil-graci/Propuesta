@@ -19,9 +19,6 @@ class Registro : AppCompatActivity() {
         setContentView(R.layout.activity_registro)
         val botonRegistrar = findViewById<Button>(R.id.btnRegistrar)
 
-        botonRegistrar.setOnClickListener {
-            Toast.makeText(this, "Registro guardado", Toast.LENGTH_SHORT).show()
-        }
 
         val toolbar = findViewById<MaterialToolbar>(R.id.toolbar_header)
         setSupportActionBar(toolbar)
@@ -51,6 +48,11 @@ class Registro : AppCompatActivity() {
                     true
                 }
 
+                R.id.nav_cobrar -> {
+                    startActivity(Intent(this, Cobrar::class.java))
+                    true
+                }
+
                 else -> false
             }
         }
@@ -64,7 +66,13 @@ class Registro : AppCompatActivity() {
                     MaterialAlertDialogBuilder(this)
                         .setTitle("Éxito")
                         .setMessage("El registro se guardó correctamente")
-                        .setPositiveButton("OK", null)
+                        .setPositiveButton("OK") { _, _ ->
+
+                            val intent = Intent(this, Cobrar::class.java)
+                            startActivity(intent)
+                            finish()
+
+                        }
                         .show()
                 }
                 .setNegativeButton("No", null)
