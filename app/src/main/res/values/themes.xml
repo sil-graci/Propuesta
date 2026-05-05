@@ -13,8 +13,8 @@
     <!-- Estilo del texto del título -->
     <style name="MyToolbarTitle" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
         <item name="android:textStyle">bold</item>
-        <item name="android:textSize">28sp</item>
-        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/turquesa</item>
     </style>
 
     <!-- Estilo general del Toolbar -->

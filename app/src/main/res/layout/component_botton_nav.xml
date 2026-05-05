@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_gravity="bottom"
-    android:background="@color/white"
+    android:background="@drawable/header_bg"
     app:itemIconTint="@color/turquesa"
     app:itemTextColor="@color/turquesa"
     app:itemIconSize="32dp"
