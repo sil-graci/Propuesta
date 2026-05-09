@@ -3,6 +3,8 @@ package com.silvia.ui_clubdeportivo
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
+import android.widget.EditText
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.appbar.MaterialToolbar
@@ -47,6 +49,14 @@ class CobrarActividadActivity : AppCompatActivity() {
         val botonCobrar = findViewById<Button>(R.id.btnCobrar)
 
         botonCobrar.setOnClickListener {
+            val fecha = findViewById<EditText>(R.id.fechaInput)
+            if (fecha.text.toString().isEmpty()
+
+            ) {
+                Toast.makeText(this, "Debe completar los campos obligatorios", Toast.LENGTH_SHORT).show()
+                return@setOnClickListener
+
+            }
             MaterialAlertDialogBuilder(this)
                 .setTitle("Confirmar")
                 .setMessage("¿Confirma el pago?")

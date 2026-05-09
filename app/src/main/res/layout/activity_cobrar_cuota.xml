@@ -120,7 +120,7 @@
                 android:id="@+id/montoInput"
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
-                android:hint="Monto"
+                android:hint="Monto *"
                 android:inputType="numberDecimal"
                 android:padding="12dp"
                 android:background="@color/background"
@@ -141,8 +141,8 @@
                 android:id="@+id/fechaInput"
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
-                android:hint="dd/mm/aaaa"
-                android:inputType="date"
+                android:hint="dd/mm/aaaa *"
+                android:inputType="datetime"
                 android:padding="12dp"
                 android:background="#F2F2F2"/>
         </LinearLayout>
