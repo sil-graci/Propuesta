@@ -217,6 +217,6 @@
     <!-- Bottom Nav -->
     <include
         android:id="@+id/bottom_navigation"
-        layout="@layout/component_botton_nav"/>
+        layout="@layout/component_bottom_nav"/>
 
 </LinearLayout>

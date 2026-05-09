@@ -415,7 +415,7 @@
     <!-- NAVEGACIÓN INFERIOR -->
     <include
         android:id="@+id/bottomNavigation"
-        layout="@layout/component_botton_nav"
+        layout="@layout/component_bottom_nav"
         android:layout_width="match_parent"
         android:layout_height="wrap_content" />
 

@@ -37,7 +37,7 @@
     <!-- Incluimos el componente de navegación inferior -->
     <include
         android:id="@+id/bottom_navigation"
-        layout="@layout/component_botton_nav"
+        layout="@layout/component_bottom_nav"
         android:layout_width="match_parent"
         android:layout_height="wrap_content" />
 
