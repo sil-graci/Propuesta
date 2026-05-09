@@ -23,18 +23,12 @@
     <color name="card_background">#FFFFFF</color>
 
     <!-- Text Colors -->https://encycolorpedia.es/37393f
-    <!-- colores anteriores
-    <color name="text_primary">#212121</color>
-    <color name="text_secondary">#757575</color>   -->
-    <color name="text_primary">#3F51B5</color>
-    <color name="text_secondary">#4958B4</color>
+    <color name="text_primary">#FF000000</color>
+    <color name="text_secondary">#37393f</color>
     <color name="text_on_primary">#FFFFFF</color>
     <color name="red">#F00</color>
-    <!-- Text Colors -->
-    <!-- colores anteriores
-    <color name="primario">#3F51B5</color>
-    <color name="secundario">#DC9D28</color>
-    <color name="fondo">#EEEEEE</color> -->
+
+
     <!-- colores Fede -->
     <color name="turquesa">#00A99D</color>
     <color name="turquesa_claro">#E0F7F5</color>

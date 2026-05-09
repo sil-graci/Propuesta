@@ -67,7 +67,7 @@
                     android:id="@+id/txtClienteNombre"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Nombre: Rosalia Herrera"
+                    android:text="Nombre: Carmen Silva"
                     android:textColor="@color/text_primary"
                     android:textSize="16sp"
                     android:layout_marginTop="4dp"/>
@@ -76,7 +76,7 @@
                     android:id="@+id/txtSocioDni"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="DNI: 32.899.768"
+                    android:text="DNI: 44.754.672"
                     android:textColor="@color/text_primary"
                     android:textSize="14sp"
                     android:layout_marginTop="2dp"/>

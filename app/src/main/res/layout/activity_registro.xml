@@ -158,7 +158,7 @@
                             android:layout_height="wrap_content"
                             android:text="@string/registro_cargar_apto"
                             android:textSize="14sp"
-                            android:textColor="@color/text_primary"
+                            android:textColor="@color/text_splash_screen"
                             android:textStyle="bold" />
 
                     </LinearLayout>

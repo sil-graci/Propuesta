@@ -6,7 +6,7 @@
     android:padding="12dp"
     android:gravity="center_vertical"
     android:layout_marginBottom="8dp"
-    android:background="@drawable/card_bg">
+    android:background="@drawable/edit_text_bg">
 
     <!-- Avatar -->
     <ImageView
@@ -31,7 +31,7 @@
             android:id="@+id/tvNombre"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"            
-            android:textColor="@color/dark_gray"
+            android:textColor="@color/text_primary"
             android:textSize="15sp"
             android:textStyle="bold"/>  
 
@@ -39,7 +39,7 @@
             android:id="@+id/tvDni"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textColor="@color/gray"
+            android:textColor="@color/text_secondary"
             android:textSize="13sp"
             android:layout_marginTop="2dp"/>
 
@@ -47,7 +47,7 @@
             android:id="@+id/tvContacto"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textColor="@color/gray"
+            android:textColor="@color/text_secondary"
             android:textSize="13sp"
             android:layout_marginTop="2dp"/>
 

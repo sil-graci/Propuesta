@@ -53,14 +53,18 @@ class UsersActivity : BaseActivity() {
 
         val avatarImages = listOf(
             R.drawable.imagen1, R.drawable.imagen2, R.drawable.imagen3,
-            R.drawable.imagen4, R.drawable.imagen5
+            R.drawable.imagen4, R.drawable.imagen5,R.drawable.imagen6,R.drawable.imagen7
         )
 
         result.forEach { socio ->
             val view = layoutInflater.inflate(R.layout.item_socio, container, false)
 
             val imgAvatar = view.findViewById<ImageView>(R.id.imgAvatar)
-            imgAvatar.setImageResource(avatarImages.random())
+            //imgAvatar.setImageResource(avatarImages.random())
+
+            // Avatar fijo por socio
+            val avatar = avatarImages[(socio.id - 1) % avatarImages.size]
+            imgAvatar.setImageResource(avatar)
 
             view.findViewById<TextView>(R.id.tvNombre).text = socio.nombre
             view.findViewById<TextView>(R.id.tvDni).text = "DNI ${socio.dni}"
@@ -119,7 +123,7 @@ class UsersActivity : BaseActivity() {
         val btnSocios = findViewById<Button>(R.id.btnSocios)
         val btnNoSocios = findViewById<Button>(R.id.btnNoSocios)
         val btnBloqueados = findViewById<Button>(R.id.btnBloqueados)
-        val primaryColor = getColor(R.color.turquesa)
+        val primaryColor = getColor(R.color.primary)
         val white = getColor(R.color.text_on_primary)
 
         val buttons = listOf(btnSocios to 0, btnNoSocios to 1, btnBloqueados to 2)

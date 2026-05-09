@@ -112,10 +112,10 @@ class CarnetActivity : AppCompatActivity() {
 
 
             findViewById<TextView>(R.id.txtNumeroCarnet).text =
-                "N° de Carnet: 10"
+                "N° de Carnet: 5"
 
-            findViewById<TextView>(R.id.txtNombre).text = "Martín López"
-            findViewById<TextView>(R.id.txtDni).text = "DNI: $dniIngresado"
+            findViewById<TextView>(R.id.txtNombre).text = "Pedro Sanchez"
+            findViewById<TextView>(R.id.txtDni).text = "DNI: 22.445.778"
             findViewById<TextView>(R.id.txtFechaEmision).text =
                 "Fecha de emisión: 14/10/2025"
             findViewById<TextView>(R.id.txtFechaVencimiento).text =

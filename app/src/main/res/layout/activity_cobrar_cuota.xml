@@ -67,7 +67,7 @@
                     android:id="@+id/txtSocioNumero"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Socio Nro 10"
+                    android:text="Socio Nro 1"
                     android:textColor="@color/text_primary"
                     android:textStyle="bold"
                     android:textSize="18sp"/>
@@ -76,7 +76,7 @@
                     android:id="@+id/txtSocioNombre"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Nombre: Martín López"
+                    android:text="Nombre: Carlos López"
                     android:textColor="@color/text_primary"
                     android:textSize="16sp"
                     android:layout_marginTop="4dp"/>
